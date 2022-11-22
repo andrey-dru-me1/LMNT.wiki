@@ -1,3 +1,4 @@
 - [Установка Unity](https://github.com/andrey-dru-me1/LMNT.wiki.git)
 - [Установка git](https://github.com/andrey-dru-me1/LMNT.wiki.git)
+- [Работа в терминале](https://github.com/andrey-dru-me1/LMNT.wiki.git)
 - [Работа с гитом](https://github.com/andrey-dru-me1/LMNT.wiki.git)
