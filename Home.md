@@ -1,1 +1,2 @@
 - [Установка Unity](https://github.com/andrey-dru-me1/LMNT.wiki.git)
+- [Установка git](https://github.com/andrey-dru-me1/LMNT.wiki.git)
